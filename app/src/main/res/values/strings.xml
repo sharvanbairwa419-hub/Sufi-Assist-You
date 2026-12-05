@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Sufi Assist</string>
+    <string name="accessibility_service_label">Sufi Assist Media &amp; UPI Guard</string>
+    <string name="accessibility_service_description">100% offline assistant that auto-skips and mutes ads on YouTube and Spotify while automatically entering Sleep/Bypass Mode whenever UPI or banking apps are opened. Zero network access.</string>
+    <string name="tile_label">Sufi Assist</string>
+    <string name="tile_subtitle_active">Active</string>
+    <string name="tile_subtitle_paused">Paused</string>
+    <string name="tile_subtitle_sleeping">UPI Guard</string>
+    <string name="dashboard_tab">Dashboard</string>
+    <string name="payment_guard_tab">Payment Guard</string>
+    <string name="calibration_tab">Calibration</string>
+    <string name="status_active_title">Sufi Assist Active</string>
+    <string name="status_paused_title">Service Paused</string>
+    <string name="status_sleeping_upi_title">Sleeping for UPI Guard</string>
+    <string name="restricted_settings_title">Android 13+ Restricted Settings</string>
+    <string name="restricted_settings_body">If you sideloaded Sufi Assist via APK, Android 13+ blocks Accessibility toggle until you allow restricted settings in App Info.</string>
+    <string name="open_app_info_btn">1-Tap Open App Info</string>
+    <string name="open_accessibility_btn">Enable Accessibility</string>
+    <string name="manage_protected_apps_btn">+ Manage Protected Apps</string>
+    <string name="live_diagnostic_log_title">Live Diagnostic Log</string>
+</resources>

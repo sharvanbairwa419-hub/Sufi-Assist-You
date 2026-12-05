@@ -1,0 +1,6 @@
+{
+  "name": "Sufi Assist",
+  "description": "100% offline, privacy-first Android media companion with YouTube & Spotify ad auto-skip/mute, Smart Payment Guard for UPI & banking apps, and local monthly analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
